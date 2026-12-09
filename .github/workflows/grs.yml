@@ -17,7 +17,17 @@ jobs:
           card: stats
           options: username=${{ github.repository_owner }}&show_icons=true&show=reviews,prs_merged,prs_merged_percentage&theme=vision-friendly-dark
           path: profile/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          # GITHUB_TOKEN is a repo-scoped installation token and cannot read
+          # user-level contribution stats; use a personal access token.
+          token: ${{ secrets.GH_STATS_TOKEN }}
+
+      - name: Reject error cards
+        run: |
+          if grep -q "Something went wrong" profile/stats.svg; then
+            echo "::error::stats card generation failed; not committing"
+            grep -o '<tspan[^>]*>[^<]*' profile/stats.svg
+            exit 1
+          fi
 
       - name: Commit cards
         run: |
