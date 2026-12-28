@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Marcel Ramos P&#233;rez's GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 48, Total Commits  (last year) : 3708, Total PRs: 632, Total PRs Merged: 536, Merged PRs Percentage: 84.81, Total PRs Reviewed: 52, Total Issues: 558, Contributed to (last year): 206</desc>
+        <desc id="descId">Total Stars Earned: 48, Total Commits  (last year) : 3704, Total PRs: 632, Total PRs Merged: 536, Merged PRs Percentage: 84.81, Total PRs Reviewed: 52, Total Issues: 558, Contributed to (last year): 206</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 44.31702286630384;
+        stroke-dashoffset: 44.32879062280174;
       }
     }
   
